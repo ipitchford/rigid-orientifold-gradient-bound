@@ -1,0 +1,60 @@
+\section{A finite correction bound even when the leading energy cancels}
+The gradient inequality is measured relative to the signed potential. A candidate with very small vacuum energy can arise from near cancellation of much larger terms. To test this case, measure a correction against the sum of the positive flux energies. Use the constant-$B$ chart, hold all axions fixed and set
+\[
+ Y=\sum_{i=1}^3t_i\partial_{t_i},\qquad
+ P=V_h+\sum_{p=0,2,4,6}V_{F_p} .
+\]
+Here $V_h$ is the Neveu--Schwarz square in \eqref{eq:real}. In the original chart, $Y=3\partial_D-X$, with $X$ as displayed in Section~4; this defines the same test without choosing a particular B\'ezout complement. The sum $P$ is the sum of the two norm terms in \eqref{eq:real} and is unchanged by the coordinate transformation. The class with $P=0$ has both flux tensors zero and places no constraint on a potential generated entirely by corrections. For $P>0$, define the pointwise quantity
+\[
+ \eta=\frac{1}{P}\max\left\{|\delta V|,\ |X\delta V|/9,\ |Y\delta V|/3\right\}.
+\]
+The test $\eta$ depends on the chosen flux point through the factorisation defining $X$ and $Y$; these are not fixed vector fields independent of the fluxes. The divisors are the weights of the leading terms under the indicated derivatives. This specifies the convention in which the percentage below applies.
+\begin{theorem}\label{thm:cor}
+At any stationary point of $V_0+\delta V$ with strictly positive energy and $P>0$,
+\[
+ \eta> c_*:=\frac{3}{37+4\sqrt{37}}\simeq 0.0489.
+\]
+The constant is optimal for these three pointwise tests with differentiable corrections allowing all first jets (values and first derivatives at the point). It is already optimal when the flux coefficients in the displayed basis are integers and the field values are real and unquantised; additional compactification constraints are not imposed.
+\end{theorem}
+
+\begin{proof}
+Normalise the energy terms by $P$. Within this proof, put $h=V_h/P$, $f=V_{F_0}/P$, $s_p=V_{F_p}/P$ for $p=2,4,6$, $s=\sum s_p$, and $q=\sum p s_p/9$; these are energy fractions, not the bare flux coefficients of Section~2. Then $h+f+s=1$, and $s\leq9q/2$. In the constant-$B$ chart the absolute value of the local term in \eqref{eq:real} is exactly $4\sqrt{V_h V_{F_0}}$ because the pairing selects only the cubic coefficient of $A$. Thus $a:=V_0/P=1\pm4\sqrt{hf}$. From \eqref{eq:slope} and from the weights of the squares under $Y$, respectively,
+\[
+ \frac{XV_0}{9P}=a+q,\qquad
+ \frac{YV_0}{3P}=-h+f+\sum_{p=2,4,6}(1-p/3)s_p
+ =1-2h-3q .
+\]
+Positivity after correction implies $a>-\eta$ and stationarity implies $|a+q|,|1-2h-3q|\leq\eta$. Consequently $q<2\eta$. Suppose $\eta\leq c_*<1/13$. Then $a\leq\eta-q<1$, so $a=1-4\sqrt{hf}$ and $4\sqrt{hf}<1+\eta$.
+
+Since the three form degrees lie between two and six, $3q/2\leq s\leq9q/2$. Thus $s\leq9\eta$ and $|s-3q|\leq3q/2\leq3\eta$. The $Y$ derivative equals $f-h+s-3q$ in the chosen units. Its bound gives $|f-h|\leq4\eta$. But $h+f=1-s$, so
+\[
+ 4hf=(1-s)^2-(f-h)^2\ \geq\ (1-9\eta)^2-16\eta^2
+   =(1-5\eta)(1-13\eta).
+\]
+All factors are positive in the range used. Combining with $4\sqrt{hf}<1+\eta$ gives $3-74\eta+259\eta^2<0$. Its smaller zero is $c_*$, a contradiction.
+
+To see optimality, take $h=(1-5c_*)/2$, $f=(1-13c_*)/2$, $s_2=9c_*$ and $s_4=s_6=0$, choosing $B^{\mathsf T}\Omega A>0$, hence $V_{\rm loc}<0$ in the sign convention of \eqref{eq:real}. These fractions are realised at $t_i=u=1$ and zero axions by choosing the constant coefficient of $B$, and the cubic and one quadratic coefficient of $A$. They give $a=-c_*$, $XV_0/(9P)=c_*$ and $YV_0/(3P)=-c_*$. A smooth local correction can cancel the full gradient at this point and take the value $(c_*+\varepsilon)P$ for any $\varepsilon>0$. Its value and first derivatives there can be prescribed independently. Once the limiting fractions are found, this optimality step is near-immediate because the correction class allows all first jets. This establishes the infimum for the stated tests. No claim about the form of a microscopic correction enters the optimality argument.
+\end{proof}
+
+In particular, along any family with $P>0$ in which all three correction ratios tend to zero, a sequence of corrected positive critical points is impossible. The estimate permits an arbitrarily small ratio $|V_0|/P$. Applying it to a given compactification requires control of the value and derivatives of the total omitted contribution in this chart.
+
+\begin{proposition}[Integer coefficients at the sharp threshold]\label{prop:integer}
+The limiting fractions in Theorem~\ref{thm:cor} can be realised with integral $A,B$ and $B^{\mathsf T}\Omega A=1$.
+\end{proposition}
+\begin{proof}
+Write $h_*=(1-5c_*)/2$, $f_*=(1-13c_*)/2$ and $s_*=9c_*$. They are strictly positive and sum to one. For any positive integer $n$ and real $L>0$, choose
+\[
+ \begin{gathered}
+ B=1,\qquad A=T_1T_2T_3+nT_1T_2,\qquad b_i=\xi=0,\\
+ t_1=t_2=L,\quad t_3=n\sqrt{f_*/s_*},\quad
+ u=\calV\sqrt{h_*/f_*}.
+ \end{gathered}
+\]
+Only the NS square, the cubic RR square and one quadratic RR square are nonzero. Their ratios satisfy
+\[
+ \frac{V_{F_0}}{V_h}=\frac{\calV^2}{u^2}=\frac{f_*}{h_*},\qquad
+ \frac{V_{F_2}}{V_{F_0}}=\frac{n^2}{t_3^2}=\frac{s_*}{f_*}.
+\]
+Their normalised fractions are therefore exactly $h_*,f_*,s_*$. The charge pairing is one, so $V_{\rm loc}=-2/u^3<0$ in the sign convention of \eqref{eq:real}. As in Theorem~\ref{thm:cor}, prescribe a smooth correction's full first derivative to cancel $dV_0$ and its value to be $(c_*+\varepsilon)P$ at this point. The corrected energy is $\varepsilon P>0$ and $\eta=c_*+\varepsilon$. Such a local function exists: in any real coordinate neighbourhood, its constant and linear terms prescribe this value and derivative. Multiplication by a smooth bump function equal to one near the point extends it to a global smooth function on the field domain without changing that first jet. This proves the same infimum with integer coefficients.
+\end{proof}
+The construction controls only the displayed coefficient lattice and a local correction. It neither checks a global period lattice and tadpole condition nor estimates a string-loop or $\alpha'$ correction.

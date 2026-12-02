@@ -1,0 +1,20 @@
+Release replay environment (2 December 2026, macOS arm64 host)
+Interpreter (printed inside the run, not assumed): uv-managed CPython 3.12.11, invoked from the package root as
+  uv run -q --no-project --python 3.12 --with sympy==1.14.0 python3 -I -B -O <script>.py
+with SymPy 1.14.0 (also printed inside the run; pinned in requirements.txt). sys.flags.optimize = 1 was printed.
+Working directory: the package root. Flags: -I -B -O for every script; every check raises an explicit exception and
+exits 1 on failure (no assert). OMP/OPENBLAS/MKL threads set to 1. No random numbers are used; one process at a time.
+Run times: each script a few seconds.
+GitHub CI: ubuntu-latest, actions/setup-python 3.12, pip install -r requirements.txt (SymPy 1.14.0). Every push:
+MANIFEST.sha256 check; the three checkers under -O in a fresh copy; byte comparison of each output with results/;
+three negative controls.
+Comparison policy (CI, README, this file and REPLAY_RECEIPT.md): every regenerated output must be byte-identical to
+the file in results/. All printed lines are exact statements except the informational decimal for c_* in
+verify_robustness.txt, which is the shortest repr of an IEEE double and is platform-independent; no tolerance is
+declared and none is applied. No output prints interpreter, environment, path or timing fields, so none are excluded.
+The macOS release replay matched every output byte for byte.
+Negative controls (exact changes; each altered copy must exit 1 under -O with "Check failed"):
+  verify.py            length_sq = 2*3**2 + 3*Rational(1,2)  ->  ... + 1         (metric length of X)
+  verify_robustness.py gap == 259*c**2-74*c+3                ->  ... +4           (gap polynomial constant)
+  verify_extensions.py equality total energy 13*H_point/4    ->  14*H_point/4     (equality-example energy)
+PDF: pdfTeX 1.40.29 (TeX Live), two passes with -halt-on-error via build.sh; 7 A4 pages; author metadata Anonymous.

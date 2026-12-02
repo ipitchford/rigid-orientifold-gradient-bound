@@ -1,0 +1,6 @@
+Encoded NS bracket minus the square norm equals six times the Bianchi remainder.
+Translation/rescaling matrices and the alternating coefficient pairing agree.
+All three norm factors and the local charge transform covariantly.
+Encoded Bianchi polynomials match all flattening minors, up to sign.
+The slope inequality gives epsilon_V >= 27/13.
+The explicit S8 example maps to B'=1 exactly.

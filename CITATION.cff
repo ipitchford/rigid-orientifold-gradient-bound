@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the accompanying manuscript."
+type: article
+title: "A gradient bound for all Bianchi-compatible fluxes in a rigid type IIA orientifold truncation"
+authors:
+  - family-names: Anonymous
+version: 0.1.0-candidate
+doi: 10.5281/zenodo.24763574
+repository-code: "https://github.com/ipitchford/rigid-orientifold-gradient-bound"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24763574
+    description: "This version"
+  - type: doi
+    value: 10.5281/zenodo.24763573
+    description: "All versions (concept DOI)"
+date-released: 2026-12-02
+license: CC0-1.0
+abstract: >-
+  The complete Bianchi-compatible NS flux tensor in a specified rigid type IIA
+  orientifold truncation has rank at most one. Factorwise changes of field
+  coordinates transfer an established gradient bound to every branch, including
+  the generic nongeometric case. The paper gives an integer-coefficient equality
+  example and a sharp pointwise correction threshold, with an integer-coefficient
+  realization of its infimum. The claims concern the specified real potential,
+  not a complete string compactification.

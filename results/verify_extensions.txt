@@ -1,0 +1,5 @@
+Full eight-field gradient attains epsilon_V = 27/13 (positive source).
+Integer threshold family has charge 1 and the exact limiting fractions.
+An explicit affine correction cancels all eight derivatives; eta = c_* + eps.
+Nine rational-point tests: eight monomial tensors and one fully nonzero tensor.
+Each checks full potential covariance, ||X||^2 = 39/2 and the exact slope residual.

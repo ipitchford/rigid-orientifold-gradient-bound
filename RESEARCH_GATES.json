@@ -1,0 +1,226 @@
+{
+ "schemaVersion": "1.0",
+ "provenance": "Compiled 2 December 2026 for 0.1.0-candidate from the dated source reading, later-work searches and corpus comparison of the internal AI-assisted preparation (Codex gpt-6-astra lead), the claim-to-evidence binding, the Claude cross-model audit and the paper (Sections 1, 3, 5 and 6). It records scrutiny performed, not historical priority.",
+ "contributionMap": [
+  {
+   "claim": "For every real choice of fluxes satisfying the Bianchi identities of the rigid type IIA T6/(Z3xZ3) orientifold truncation, epsilon_V >= 27/13 wherever V0 > 0; the generic class S8 admits no positive critical point",
+   "unit": "statement",
+   "paperLocation": "abstract; Theorem 1; Sections 2-4",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "web search (arXiv, publisher and indexing sites); exact-title and DOI searches for later work",
+     "query": "\"rigid\" \"orientifold\" \"S8\" Shukla; \"Z3\" \"Z3\" \"rank-one\" flux de Sitter / no-go; \"1909.10993\" 2025 and 2026; \"orientifold\" \"Segre\" flux; \"rank one\" \"Bianchi\" \"flux\" \"de Sitter\"; \"nongeometric\" \"rank-one\" no-go; \"T6\" \"Z3\" \"Z3\" \"nongeometric\" \"no-go\""
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: Shukla arXiv:1909.10993v3, HKTT arXiv:0711.2512v3, FPRW arXiv:0812.3886v3, de Carlos-Guarino-Moreno arXiv:0907.5580v3, Prieto-Quirant-Shukla arXiv:2402.13899v2",
+     "query": "Shukla Eqs. 3.12, 4.30-4.34, 4.39, 4.41-4.44, after 4.51, B.4, A.5; HKTT Sec. 3.2 Eqs. 13-15; FPRW Secs. 2.1, 4.3, 5.1, Table 5; CGM Secs. 3.1, 4; PQS Secs. 2.3, 4, 5.3, 6"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the Evidence Press corpus (all published release pages and metadata), read-only text search",
+     "query": "orientifold; nongeometric; Segre; de Sitter; Bianchi; flux"
+    }
+   ],
+   "closestPriorWork": "HKTT 2007 Sec. 3.2 (the constant, for H and RR fluxes); FPRW 2009 Sec. 5.1 (same case-I orientifold with one geometric flux rotated to H); Shukla 2021 (S1-S7 excluded, S8 left open; generic factorization visible in Eq. 4.42)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "the constant and the transfer strategy are credited; the complete reduction of the Bianchi locus, including zero-entry cases and the transformation of the whole real potential, was not found in the searches"
+  },
+  {
+   "claim": "Every nonzero compatible NS flux tensor factors as a product of three real two-vectors (rank at most one), including all zero-entry cases",
+   "unit": "statement",
+   "paperLocation": "Lemma 1; Section 2",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "web search (arXiv, publisher and indexing sites); exact-title and DOI searches for later work",
+     "query": "\"rigid\" \"orientifold\" \"S8\" Shukla; \"Z3\" \"Z3\" \"rank-one\" flux de Sitter / no-go; \"1909.10993\" 2025 and 2026; \"orientifold\" \"Segre\" flux; \"rank one\" \"Bianchi\" \"flux\" \"de Sitter\"; \"nongeometric\" \"rank-one\" no-go; \"T6\" \"Z3\" \"Z3\" \"nongeometric\" \"no-go\""
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: Shukla arXiv:1909.10993v3, HKTT arXiv:0711.2512v3, FPRW arXiv:0812.3886v3, de Carlos-Guarino-Moreno arXiv:0907.5580v3, Prieto-Quirant-Shukla arXiv:2402.13899v2",
+     "query": "Shukla Eqs. 3.12, 4.30-4.34, 4.39, 4.41-4.44, after 4.51, B.4, A.5; HKTT Sec. 3.2 Eqs. 13-15; FPRW Secs. 2.1, 4.3, 5.1, Table 5; CGM Secs. 3.1, 4; PQS Secs. 2.3, 4, 5.3, 6"
+    }
+   ],
+   "closestPriorWork": "Shukla 2021 Eq. 4.42 (generic factorization for dressed fluxes with all entries nonzero); the Segre description of rank-one tensors (classical)",
+   "verdict": "partially-known-cited",
+   "verdictNote": "the generic case is in Shukla and credited; the zero-entry strata are covered by the flattening argument"
+  },
+  {
+   "claim": "27/13 is attained for integer coefficients in the displayed flux basis (pairing -1, a positive source term in the convention of Eq. 2)",
+   "unit": "statement",
+   "paperLocation": "Proposition 1",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "web search (arXiv, publisher and indexing sites); exact-title and DOI searches for later work",
+     "query": "\"rigid\" \"orientifold\" \"S8\" Shukla; \"Z3\" \"Z3\" \"rank-one\" flux de Sitter / no-go; \"1909.10993\" 2025 and 2026; \"orientifold\" \"Segre\" flux; \"rank one\" \"Bianchi\" \"flux\" \"de Sitter\"; \"nongeometric\" \"rank-one\" no-go; \"T6\" \"Z3\" \"Z3\" \"nongeometric\" \"no-go\""
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: Shukla arXiv:1909.10993v3, HKTT arXiv:0711.2512v3, FPRW arXiv:0812.3886v3, de Carlos-Guarino-Moreno arXiv:0907.5580v3, Prieto-Quirant-Shukla arXiv:2402.13899v2",
+     "query": "Shukla Eqs. 3.12, 4.30-4.34, 4.39, 4.41-4.44, after 4.51, B.4, A.5; HKTT Sec. 3.2 Eqs. 13-15; FPRW Secs. 2.1, 4.3, 5.1, Table 5; CGM Secs. 3.1, 4; PQS Secs. 2.3, 4, 5.3, 6"
+    }
+   ],
+   "closestPriorWork": "HKTT 2007 (the inequality); FPRW 2009 (case-I reduction)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "sharpness is stated for the unrestricted coefficient class only, not for a prescribed negative-source subset"
+  },
+  {
+   "claim": "At a positive stationary point created by an additive correction, eta = max(|dV|,|X dV|/9,|Y dV|/3)/P > c_* = 3/(37+4 sqrt 37), about 4.89%; the threshold is sharp for arbitrary smooth local corrections and is realized with integer coefficients and real field values",
+   "unit": "statement",
+   "paperLocation": "Theorem 2; Proposition 2; Section 5",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "web search (arXiv, publisher and indexing sites); exact-title and DOI searches for later work",
+     "query": "\"rigid\" \"orientifold\" \"S8\" Shukla; \"Z3\" \"Z3\" \"rank-one\" flux de Sitter / no-go; \"1909.10993\" 2025 and 2026; \"orientifold\" \"Segre\" flux; \"rank one\" \"Bianchi\" \"flux\" \"de Sitter\"; \"nongeometric\" \"rank-one\" no-go; \"T6\" \"Z3\" \"Z3\" \"nongeometric\" \"no-go\""
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: Shukla arXiv:1909.10993v3, HKTT arXiv:0711.2512v3, FPRW arXiv:0812.3886v3, de Carlos-Guarino-Moreno arXiv:0907.5580v3, Prieto-Quirant-Shukla arXiv:2402.13899v2",
+     "query": "Shukla Eqs. 3.12, 4.30-4.34, 4.39, 4.41-4.44, after 4.51, B.4, A.5; HKTT Sec. 3.2 Eqs. 13-15; FPRW Secs. 2.1, 4.3, 5.1, Table 5; CGM Secs. 3.1, 4; PQS Secs. 2.3, 4, 5.3, 6"
+    }
+   ],
+   "closestPriorWork": "no correction-threshold statement of this form was found in the cited works or searches",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "a mathematical statement about the stated pointwise tests; no microscopic correction is modelled"
+  },
+  {
+   "claim": "Method: flattening minors to characterize the Bianchi locus; simultaneous SL(2,R)^3 fractional-linear changes of field coordinates preserving the norm terms, the source pairing and the kinetic metric; Cauchy-Schwarz with the dilaton-volume vector field X",
+   "unit": "method",
+   "paperLocation": "Sections 2-4",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: Shukla arXiv:1909.10993v3, HKTT arXiv:0711.2512v3, FPRW arXiv:0812.3886v3, de Carlos-Guarino-Moreno arXiv:0907.5580v3, Prieto-Quirant-Shukla arXiv:2402.13899v2",
+     "query": "Shukla Eqs. 3.12, 4.30-4.34, 4.39, 4.41-4.44, after 4.51, B.4, A.5; HKTT Sec. 3.2 Eqs. 13-15; FPRW Secs. 2.1, 4.3, 5.1, Table 5; CGM Secs. 3.1, 4; PQS Secs. 2.3, 4, 5.3, 6"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "web search (arXiv, publisher and indexing sites); exact-title and DOI searches for later work",
+     "query": "\"rigid\" \"orientifold\" \"S8\" Shukla; \"Z3\" \"Z3\" \"rank-one\" flux de Sitter / no-go; \"1909.10993\" 2025 and 2026; \"orientifold\" \"Segre\" flux; \"rank one\" \"Bianchi\" \"flux\" \"de Sitter\"; \"nongeometric\" \"rank-one\" no-go; \"T6\" \"Z3\" \"Z3\" \"nongeometric\" \"no-go\""
+    }
+   ],
+   "closestPriorWork": "HKTT 2007 (dilaton-volume inequality); FPRW 2009 Sec. 4.3 (transfer of epsilon bounds by field redefinitions); de Carlos-Guarino-Moreno 2010 Sec. 3.1 (real fractional-linear transformations for nongeometric fluxes)",
+   "verdict": "known-cited",
+   "verdictNote": "each tool is credited; their combination for the complete rigid-model locus is the contribution"
+  }
+ ],
+ "sourcesReadInFull": [
+  {
+   "citation": "Shukla, P., Physical Review D 103 (2021) 086010",
+   "usedFor": "the model, potential, Bianchi identities and the open class S8",
+   "readWhat": "arXiv:1909.10993v3 in full; Eqs. 3.12, 4.30-4.34, 4.39, 4.41-4.44, the paragraph after 4.51, Appendix A Eq. A.5, Appendix B.4",
+   "evidenceLocator": "https://doi.org/10.1103/PhysRevD.103.086010",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Hertzberg, M. P., Kachru, S., Taylor, W. and Tegmark, M., JHEP 2007(12) 095",
+   "usedFor": "the constant 27/13 and the dilaton-volume inequality",
+   "readWhat": "arXiv:0711.2512v3 in full; Sections 1-6 and Appendix A; Sec. 3.2 Eqs. 13-15",
+   "evidenceLocator": "https://doi.org/10.1088/1126-6708/2007/12/095",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Flauger, R., Paban, S., Robbins, D. and Wrase, T., Physical Review D 79 (2009) 086011",
+   "usedFor": "closest geometric-flux reduction for case I",
+   "readWhat": "arXiv:0812.3886v3 in full; Secs. 2.1, 4.3, 5.1, 7, Table 5 (published title verified against publisher metadata)",
+   "evidenceLocator": "https://doi.org/10.1103/PhysRevD.79.086011",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "de Carlos, B., Guarino, A. and Moreno, J. M., JHEP 2010(01) 012",
+   "usedFor": "earlier fractional-linear field changes for nongeometric fluxes in a different model",
+   "readWhat": "arXiv:0907.5580v3 in full (all 36 PDF pages); Secs. 3.1 Eqs. 3.6-3.13 and 4",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP01(2010)012",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Prieto, D., Quirant, J. and Shukla, P., JHEP 2024(05) 008",
+   "usedFor": "later F-term-ansatz restrictions, distinguished from an all-point bound",
+   "readWhat": "arXiv:2402.13899v2 in full; Secs. 2.3, 4, 5.3, 6; Tables 5-6",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP05(2024)008",
+   "date": "2026-12-02"
+  }
+ ],
+ "limitationTriage": [
+  {
+   "limitation": "Only the specified tree-level eight-field potential: nine blow-up modes, open-string fields and effects beyond the model are omitted",
+   "closingQuestion": "Does the bound survive inclusion of the twisted-sector blow-up modes?",
+   "triedOrSearched": "scoped in the abstract and Section 6; Shukla Appendix A Eq. A.5 identifies the omitted modes",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "outside the stated model; stated in Section 6",
+   "whyNotClosedNow": "requires a different potential and new research"
+  },
+  {
+   "limitation": "Integer coefficients do not establish global charge (tadpole) consistency or a string duality",
+   "closingQuestion": "Do the equality and threshold examples satisfy a global tadpole condition?",
+   "triedOrSearched": "stated after Propositions 1 and 2 and in Section 6",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "global compactification data are outside the model as stated",
+   "whyNotClosedNow": "requires global compactification input"
+  },
+  {
+   "limitation": "The sharp correction construction is a prescribed local function, not a realizable string correction or a stable vacuum",
+   "closingQuestion": "Can a microscopic alpha-prime or loop correction reach the threshold?",
+   "triedOrSearched": "stated in Theorem 2, Proposition 2 and Section 6",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "no microscopic correction model is attempted",
+   "whyNotClosedNow": "requires a microscopic computation"
+  },
+  {
+   "limitation": "Source-term sign convention: the printed real potential (4.31) and the holomorphic K, W of (4.32) differ in the sign of the source term",
+   "closingQuestion": "Do any theorems depend on that sign?",
+   "triedOrSearched": "exact algebraic reconstruction of the F-term potential from (4.32) by the lead and by the Claude audit; Theorem 1 uses only the scaling weight, Theorem 2 treats both signs",
+   "estimatedCost": "1 h, exact algebra",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "Is the constant 27/13 attained, and is the correction threshold attained?",
+   "closingQuestion": "Explicit integer examples with full-gradient checks",
+   "triedOrSearched": "Propositions 1 and 2; verify_extensions.py",
+   "estimatedCost": "hours",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "Covariance of the full potential checked symbolically factor by factor and at finitely many rational points",
+   "closingQuestion": "Is covariance proved for all fluxes and points?",
+   "triedOrSearched": "written polarization and determinant-one proof in Section 3; nine finite examples in verify_extensions.py as a cross-check",
+   "estimatedCost": "minutes",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  }
+ ],
+ "extensionScout": {
+  "by": "the internal Codex review and the lead",
+  "date": "2026-12-02",
+  "proposals": [
+   "attainment of 27/13 with integer coefficients",
+   "attainment of the correction threshold with integer coefficients",
+   "full real kinetic metric",
+   "correction test that survives cancellation of the leading energy"
+  ],
+  "actions": [
+   "done: Proposition 1",
+   "done: Proposition 2",
+   "done: Section 4",
+   "done: Theorem 2"
+  ]
+ }
+}

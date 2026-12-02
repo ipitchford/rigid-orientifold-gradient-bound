@@ -1,0 +1,49 @@
+# SPDX-License-Identifier: MIT
+name: Replay
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+  OMP_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  MKL_NUM_THREADS: "1"
+jobs:
+  exact:
+    name: Manifest; exact checks under python -O; byte comparison; negative controls
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check MANIFEST.sha256
+        run: sha256sum -c MANIFEST.sha256
+      - name: Install pinned packages
+        run: python3 -m pip install --quiet -r requirements.txt
+      - name: Exact checks in a fresh copy (cwd = package root); outputs must be byte-identical to results/
+        run: |
+          set -e
+          D="$RUNNER_TEMP/pkg"; mkdir -p "$D/out"; cp verify.py verify_robustness.py verify_extensions.py "$D/"; cd "$D"
+          python3 -I -c 'import sys, sympy; print(sys.version); print("sympy", sympy.__version__)'
+          for s in verify verify_robustness verify_extensions; do
+            python3 -I -B -O $s.py > out/$s.txt
+            cmp out/$s.txt "$GITHUB_WORKSPACE/results/$s.txt"
+            echo "$s: output byte-identical"
+          done
+      - name: Negative controls (each altered copy must exit 1 under -O)
+        run: |
+          set -e
+          D="$RUNNER_TEMP/neg"; mkdir -p "$D"; cp verify.py verify_robustness.py verify_extensions.py "$D/"; cd "$D"
+          sed -i 's/length_sq = 2 \* 3\*\*2 + 3 \* sp.Rational(1, 2)$/length_sq = 2 * 3**2 + 3 * sp.Rational(1, 2) + 1/' verify.py
+          sed -i 's/gap == 259\*c\*\*2-74\*c+3/gap == 259*c**2-74*c+4/' verify_robustness.py
+          sed -i 's#13\*H_point/4, "equality total energy"#14*H_point/4, "equality total energy"#' verify_extensions.py
+          for s in verify verify_robustness verify_extensions; do
+            ! cmp -s $s.py "$GITHUB_WORKSPACE/$s.py"
+            if python3 -I -B -O $s.py > $s.out 2>&1; then echo "$s accepted an altered value"; exit 1; fi
+            grep -q "Check failed" $s.out; echo "$s: alteration rejected"
+          done
+      - name: Working tree unchanged
+        run: test -z "$(git status --porcelain)"

@@ -1,0 +1,149 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype,xcolor,hyperref}
+\hypersetup{pdftitle={A gradient bound for all Bianchi-compatible fluxes in a rigid type IIA orientifold truncation},pdfauthor={Anonymous},colorlinks=true,linkcolor=blue!60!black,urlcolor=blue!60!black,citecolor=blue!60!black}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newcommand{\calV}{\mathcal V}
+\newcommand{\mnorm}[1]{\left\|#1\right\|_{M}^{2}}
+\title{A gradient bound for all Bianchi-compatible fluxes in a rigid type IIA orientifold truncation}
+\author{Anonymous}
+\date{\small DOI \href{https://doi.org/10.5281/zenodo.24763574}{10.5281/zenodo.24763574}\vspace{-0.6cm}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We ask whether a model's fields can remain constant at positive potential energy, as required for a vacuum with sustained accelerated cosmic expansion. Shukla's tree-level scalar potential for the untwisted sector of a type IIA $T^6/(\mathbb Z_3\times\mathbb Z_3)$ orientifold has eight classes of solutions to its Neveu--Schwarz flux constraints. Earlier scaling tests left the generic class, S8, undecided. We prove that the potential satisfies $\epsilon_V\geq 27/13$ wherever $V>0$ on every branch. The Bianchi identities force the eight coefficients to form a tensor of rank at most one. Three independent changes of field coordinates carry this tensor to a constant-flux representative. The type IIA dilaton--volume inequality then applies. The proof uses the published real potential throughout its eight-real-scalar field space. The constant is attained for integer coefficients in the displayed flux basis, without imposing further charge constraints. A positive stationary point created by an additive correction requires its value or one of two normalised directional derivatives to exceed $3/(37+4\sqrt{37})\simeq4.89\%$ of the sum of the positive flux energies. This threshold also applies when the leading vacuum energy nearly vanishes by cancellation. Its sharpness persists for integer coefficients and real (unquantised) field values, with arbitrary smooth local corrections; this does not construct a microscopic correction.
+\end{abstract}
+
+\section{The open branch and the result}
+A positive stationary point of a four-dimensional scalar potential is necessary for a de Sitter vacuum with all scalar fields constant. In string theory, a proposed vacuum must also control corrections, satisfy charge constraints and establish stability for the full spectrum. An intermediate question is whether a particular effective potential can have a positive stationary point at all.
+
+Shukla \cite[Sec.~IV.C and App.~A]{Shukla} studied the standard involution $z^i\mapsto-\bar z^i$ of the rigid type IIA orientifold of $T^6/(\mathbb Z_3\times\mathbb Z_3)$ with three odd untwisted K\"ahler moduli, frozen complex structure and no D-term. Its closed-field truncation retains $T_i=b_i+i t_i$ for $i=1,2,3$ and $N=\xi/2+i u$, with $u=e^{-D}>0$ and $t_i>0$. The $b_i$ and $\xi$ are axions. The $t_i$ measure two-cycle volumes, and $D$ is the four-dimensional dilaton. We use reduced Planck units. Neveu--Schwarz (NS) and Ramond--Ramond (RR) label the two flux sectors. The quadratic Bianchi identities are consistency conditions on the NS coefficients. Throughout, an interior point means $u,t_1,t_2,t_3>0$ and finite real axions. Shukla's analytic tests excluded positive stationary points on classes S1--S7 of the axion-dressed fluxes. Dressing means including the axion-dependent shifts of the bare flux coefficients; it can change which entries vanish. The generic branch S8 escaped those tests, and a limited numerical search found no de Sitter vacuum on S8.
+
+Write $V_0$ for the scalar potential in Eq.~(4.31) of \cite{Shukla} with the Bianchi identities in Eqs.~(3.12) and (4.34). The kinetic term is $-G_{ab}\partial\phi^a\partial\phi^b/2$, and the gradient norm uses its inverse metric.
+
+\begin{theorem}
+For every real choice of fluxes satisfying the stated Bianchi identities and at every interior point with $V_0>0$,
+\[
+ \epsilon_V=\frac{\|\nabla V_0\|^2}{2V_0^2}\ \geq\ \frac{27}{13}.
+\]
+In particular S8 admits no positive critical point, including a saddle. The bound holds for arbitrary real Ramond--Ramond flux coefficients and hence for any subset satisfying further arithmetic constraints.
+\end{theorem}
+
+Hertzberg, Kachru, Taylor and Tegmark derived the constant for ordinary $H$ and Ramond--Ramond fluxes \cite{HKTT}. Flauger, Paban, Robbins and Wrase recovered it for the same case-I orientifold with a geometric flux by rotating its one allowed metric flux to $H$ \cite[Secs.~2.1, 4.3, 5.1 and Tables 5--6]{FPRW}. Their model search omitted the nongeometric $Q$ and $R$ fluxes. De Carlos, Guarino and Moreno also used fractional-linear field changes to transfer no-go criteria for nongeometric fluxes, in isotropic $\mathbb Z_2\times\mathbb Z_2$ models \cite[Secs.~3--4]{CGM}. More recently, Prieto, Quirant and Shukla obtained restrictions under an F-term ansatz with cohomological Bianchi constraints \cite[Secs.~2.3, 4 and 5]{PQS}. Their result is not an all-point bound on the complete constraint locus of the rigid model considered here.
+
+Our contribution is to reduce that entire eight-component Bianchi locus, including generic $Q$ and $R$, to the representative to which the earlier bound applies. The generic factorisation itself is already visible in Shukla's formulas; the proof below includes its zero-component limits and the required transformation of the whole real potential. Section~2 proves factorisation from the identities. Section~3 expresses the real potential in a form that transforms on each of the three tensor indices. Section~4 derives the gradient bound and gives an equality example. Section~5 proves the sharp correction threshold and realises its limiting flux fractions with integer coefficients. Section~6 explains the scope and the accompanying checks.
+
+\section{The flux constraint in three two-dimensional spaces}
+This section identifies every allowed NS tensor, including all cases with zero entries. Collect the eight real Neveu--Schwarz coefficients in a polynomial linear in each variable separately,
+\[
+ B(T)=h+\sum_i w_iT_i+\sum_{i=1}^3 q_i\,T_jT_k+rT_1T_2T_3,
+ \qquad \{j,k\}=\{1,2,3\}\setminus\{i\}.
+\]
+The letters $h,w_i,q_i,r$ denote Shukla's $H_0,\omega_{i0},Q^i{}_0,R_0$. Denote the analogous Ramond--Ramond polynomial by $A$, with constant, linear, quadratic and cubic coefficients $e_0,e_i,m^i,m_0$. For either polynomial, the coefficient of $\prod_{i\in I}T_i$ is its tensor entry at the indicator vector of $I$. This identifies each polynomial with a real $2\times2\times2$ tensor. The identities are
+\begin{equation}
+ hq_i=w_jw_k,\qquad rw_i=q_jq_k,\qquad
+ hr=w_1q_1=w_2q_2=w_3q_3.\label{eq:bianchi}
+\end{equation}
+For a generic tensor with all entries nonzero, $B=h\prod_i(1+w_i T_i/h)$. This follows directly from Shukla (4.42), stated there for dressed fluxes; the same relations hold for bare fluxes by (3.12). The tensor language supplies a single proof that also covers zero entries.
+
+\begin{lemma}\label{lem:rank}
+A nonzero $B$ satisfying \eqref{eq:bianchi} factors as $B=\lambda\prod_i(p_i+s_i T_i)$ with real $(p_i,s_i)\ne(0,0)$. This includes all solutions with zero coefficients.
+\end{lemma}
+\begin{proof}
+Regard the first tensor index as a row index and the remaining pair as a column index, giving
+\[
+ \begin{pmatrix}h&w_3&w_2&q_1\\ w_1&q_2&q_3&r\end{pmatrix}.
+\]
+Its six $2\times2$ minors vanish by \eqref{eq:bianchi}, as do those obtained by permuting indices. Conversely the face minors give the first six relations, and the remaining minors equate the four diagonal products. A nonzero tensor whose first matrix has rank one is $v_1\otimes C$ for some $2\times2$ matrix $C$. Fix a nonzero component of $v_1$. The vanishing minors for the second index imply $\det C=0$. Thus $C=v_2\otimes v_3$, as required.
+\end{proof}
+
+\section{The real potential and its change of coordinates}
+This section checks the potential term by term, then changes coordinates to make $B$ constant. Define the matrices
+\begin{align*}
+ M_i&=\frac1{t_i}\begin{pmatrix}1&b_i\\ b_i&b_i^2+t_i^2\end{pmatrix},&
+ M&=M_1\otimes M_2\otimes M_3,&
+ J&=\begin{pmatrix}0&1\\-1&0\end{pmatrix},&
+ \Omega&=J\otimes J\otimes J.
+\end{align*}
+Set $\mnorm{C}=C^{\mathsf T}MC$. On \eqref{eq:bianchi} the potential in Shukla (4.31) is
+\begin{equation}
+ V_0=\frac{\mnorm{A+\xi B}}{2u^4}
+     +\frac{\mnorm{B}}{2u^2}
+     -\frac{2}{u^3}B^{\mathsf T}\Omega A .\label{eq:real}
+\end{equation}
+Here the tensor entries are ordered lexicographically by $(0,0,0),\ldots,(1,1,1)$. The last term is the signed localised-source contribution, denoted by $V_{\rm loc}$. We use the source sign in Shukla (4.31) as printed: $V_{\rm loc}=-2B^{\mathsf T}\Omega A/u^3$. With the same coefficient dictionary, $K=-4\log u-\log(8t_1t_2t_3)$ and the holomorphic reading $W=A(T)+2NB(T)$ of (4.32) instead give $+2B^{\mathsf T}\Omega A/u^3$ on the Bianchi locus. Thus the source coefficient agrees in magnitude, but its sign is fixed here by (4.31), not reconstructed from (4.32). Positive and negative source terms below refer to this convention, not an identification of physical O6/D6 charges. We take the printed real potential as the model input; we do not rederive the ten-dimensional compactification.
+
+To verify \eqref{eq:real}, set $\calV=t_1t_2t_3$. For a polynomial $C$, write $c_I=(\partial_I C)(b)\prod_{i\in I}t_i$, where the variables in $I$ are differentiated once each. Shukla (B.4) dresses bare fluxes with axions by translating each polynomial, so the $c_I$ are the dressed coefficients times their indicated saxions. Since
+\[
+ M_i=t_i^{-1}
+ \begin{pmatrix}1&0\\b_i&t_i\end{pmatrix}
+ \begin{pmatrix}1&b_i\\0&t_i\end{pmatrix},
+ \qquad \mnorm{C}=\calV^{-1}\sum_I c_I^2,
+\]
+the Ramond--Ramond squares in Shukla (4.33) give the first term. For the Neveu--Schwarz bracket in (4.31), use $h',w'_i,q'_i,r'$ for the dressed and saxion-weighted entries. Its difference from their sum of squares is
+\[
+ 6\sum_{j<k}\left(h'q'_i-w'_jw'_k+r'w'_i-q'_jq'_k\right),\qquad i\notin\{j,k\}.
+\]
+Each term vanishes by the first six identities. Translation and independent saxion rescaling act on each tensor index and preserve rank one. Finally $B^{\mathsf T}\Omega A=\sum_I(-1)^{|I|}B_I A_{I^c}$ is the charge pairing in Shukla (4.39). The complement $I^c$ is taken in $\{1,2,3\}$. Translation preserves this pairing. Its alternating property gives $B^{\mathsf T}\Omega(A+\xi B)=B^{\mathsf T}\Omega A$.
+
+Take $T_i=(\alpha_i z_i+\beta_i)/(\gamma_i z_i+\delta_i)$ with $\alpha_i\delta_i-\beta_i\gamma_i=1$. The coefficient column $(p,s)^{\mathsf T}$ maps to $(\delta_i p+\beta_i s,\gamma_i p+\alpha_i s)^{\mathsf T}$. Indeed
+\[
+ \frac{|p+sT_i|^2}{\operatorname{Im} T_i}
+ =\frac{|(\delta_i p+\beta_i s)+(\gamma_i p+\alpha_i s)z_i|^2}{\operatorname{Im}z_i}.
+\]
+By polarisation, the quadratic forms agree as matrices. The coefficient map preserves $J$ because its determinant is one. Applying three such maps to both flux tensors therefore preserves \eqref{eq:real} under field redefinition. Each map is an isometry of the upper half-plane. Given $p_i+s_iT_i$, take $(\alpha_i,\gamma_i)=(p_i,-s_i)$ and choose $\delta_i,\beta_i$ so that $p_i\delta_i+s_i\beta_i=1$. The transformed factor is the constant $1$. The zero tensor already gives a constant representative. Thus every nonzero $B$ has a constant representative, with the residual scalar $\lambda$ absorbed into that constant. This construction only requires a coordinate change in the four-dimensional potential; it is not a claim that every change is an exact duality of a compactification.
+
+There is also an integral statement in this coefficient basis. For an integral nonzero rank-one tensor, ratios within each nonzero factor are rational: contract the other indices against standard basis vectors so that the resulting vector is nonzero. Clear the denominators in each factor and divide out its greatest common divisor. The tensor is now a rational scalar times a product of three primitive integer vectors. Their product has content one, since B\'ezout linear combinations in the three factors multiply to give an integral combination of its entries equal to one. The scalar is therefore an integer whose absolute value is the content of the original tensor. For each primitive pair B\'ezout gives integral $\beta_i,\delta_i$ in the preceding construction, thus the change of coefficients may be chosen in $SL(2,\mathbb Z)^3$. For example, the fully nonzero tensor $B=(1+2T_1)(1-3T_2)(1+5T_3)$ becomes $B^\prime=1$ under $T_i=z_i/(1-a_i z_i)$ with $(a_1,a_2,a_3)=(2,-3,5)$, after multiplying the polynomial by the three denominators. The same coefficient maps must also act on $A$. This is an arithmetic statement about the displayed polynomial basis. It makes no assumption about which transformations preserve all global compactification data.
+
+\section{The gradient and the effect of corrections}
+This section transports the known dilaton--volume argument to every allowed flux tensor. Write $t_i$ for the imaginary fields in the constant-$B$ chart. The metric follows from $K=-4\log u-\sum_i\log t_i+\text{constant}$:
+\[
+ ds^2=2\,dD^2+\frac{d\xi^2}{2u^2}+\sum_{i=1}^3\frac{db_i^2+dt_i^2}{2t_i^2}.
+\]
+This is the real metric in the kinetic convention of Theorem~1. Hold the axions fixed and set
+\[
+ X=3\partial_D-\sum_i t_i\partial_{t_i}.
+\]
+The Neveu--Schwarz term in \eqref{eq:real} scales as $e^{2D}/\calV$, and the source term scales as $e^{3D}$. Both have weight $9$ under $X$. Each nonnegative Ramond--Ramond square with $|I|=k$ scales as $e^{4D}(\prod_{i\in I}t_i)^2/\calV$ at fixed axions. Its weight is $15-2k=9+p$ for $p=6-2k$. Write $V_{F_p}$ for the sum of Ramond--Ramond squares with that value of $p$. Here $V_{F_0}$ denotes the Romans mass energy, whereas $V_0$ denotes the full leading potential. Then
+\begin{equation}
+ XV_0=9V_0+\sum_{p=0,2,4,6}pV_{F_p}\ \geq\ 9V_0 .\label{eq:slope}
+\end{equation}
+In the real kinetic metric $G_{DD}=2$ and $G_{\log t_i,\log t_i}=1/2$, with these directions orthogonal. Hence $\|X\|^2=39/2$. Wherever $V_0>0$, Cauchy--Schwarz gives $\|\nabla V_0\|/V_0\geq9/\sqrt{39/2}$, proving the theorem. The coordinate change transports $X$ and the inequality to the original chart. For $B\ne0$ its action there has the explicit form
+\[
+ X(D)=3,\qquad X(\xi)=0,\qquad X(T_i)=-i t_i\,\frac{p_i+s_iT_i}{p_i+s_i\overline T_i}.
+\]
+Indeed the derivative of the fractional linear map is $(\gamma_i z_i+\delta_i)^{-2}$, and the chosen factor satisfies $p_i+s_iT_i=(\gamma_i z_i+\delta_i)^{-1}$. The ratio is well defined throughout the upper half-plane and is independent of the chosen normalisation of each factor. A local differential identity suffices on the physical interior. The transformed point need not lie in a preferred fundamental region or a large-volume regime.
+
+\begin{proposition}[Equality in the unrestricted coefficient class]\label{prop:equal}
+The constant $27/13$ cannot be increased for the flux class of Theorem~1, even if all coefficients in the displayed basis are integers.
+\end{proposition}
+\begin{proof}
+Take $B=1$, $A=-T_1T_2T_3$, zero axions and $u=2\calV$, with arbitrary positive $t_i$. The pairing is $B^{\mathsf T}\Omega A=-1$, so $V_{\rm loc}>0$ in the sign convention of \eqref{eq:real}. Put $H=V_h=1/(8\calV^3)$. Then $V_{F_0}=H/4$, $V_{\rm loc}=2H$ and $V_0=13H/4$; all other RR energies vanish. Every axion derivative is zero. The derivatives with respect to $D$ and each $\log t_i$ are $9H$ and $-3H/4$, respectively. Hence $\nabla V_0=(3H/2)X$ and $\epsilon_V=27/13$.
+\end{proof}
+The example has a positive source term in the convention of \eqref{eq:real}. It establishes sharpness for the stated coefficient class, not for a subset with a prescribed negative source term or additional tadpole constraints.
+
+There is a necessary test for an additive correction $\delta V$ on the same fields. At any positive stationary point of $V=V_0+\delta V$, one has $X\delta V=-XV_0$. Equation~\eqref{eq:slope} yields
+\[
+ 9\delta V-X\delta V=9V+\sum_p pV_{F_p}\ \geq\ 9V .
+\]
+This test holds even when $V_0\leq0$. The correction's derivative along $X$ enters along with its value. The proof supplies no estimate of that derivative for string-loop or $\alpha'$ corrections.
+
+\input{robustness}
+\section{Scope and reproducibility}
+This section separates the conclusion about the specified potential from questions about a complete compactification. The two bounds close the S8 exception for the stated classical potential and exclude any family of corrected positive critical points whose three correction ratios vanish. The sharp $4.89\%$ threshold measures whether at least one of those tests can be large enough, even if much larger classical energies cancel.
+Shukla's truncation omits nine blow-up modes and uses the tree-level, two-derivative potential. It also omits open-string fields and source effects beyond those represented in \eqref{eq:real}. The theorem concerns the potential on the stated fields. If additional fields are retained, the correction test still applies to a stationary point when the derivatives hold those fields fixed and $\delta V$ includes their entire contribution to the potential on the original directions. A microscopic model must establish those derivative bounds. Other orientifolds can also change the kinetic metric and Bianchi identities. These distinctions limit the inference one can draw about a fully controlled string vacuum. In particular, neither the gradient bound nor the correction threshold is a statement excluding de Sitter vacua throughout string theory.
+
+The accompanying Python scripts use exact symbolic arithmetic. The script \texttt{verify.py} checks the NS reduction, alternating pairing, tensor covariance, flattening minors and scaling constant. The script \texttt{verify\_robustness.py} checks the quadratic threshold and limiting fractions. The script \texttt{verify\_extensions.py} checks the integer constructions and differentially tests the transported vector field at explicitly specified rational points. These are reproducible checks of identities and examples, not independent verification of a string compactification. All checks raise explicit errors and also run with Python optimisation enabled.
+
+This manuscript is unrefereed. Its preparation and internal review used AI assistance; no independent external verification is claimed. The text is dedicated to the public domain under CC0-1.0, and the accompanying code is released under the MIT licence.
+
+\begin{thebibliography}{9}
+\bibitem{Shukla} P. Shukla (2021). Rigid nongeometric orientifolds and the swampland. \emph{Physical Review D, 103}, 086010. arXiv:1909.10993v3. \url{https://doi.org/10.1103/PhysRevD.103.086010}
+\bibitem{HKTT} M. P. Hertzberg, S. Kachru, W. Taylor and M. Tegmark (2007). Inflationary constraints on type IIA string theory. \emph{Journal of High Energy Physics, 2007}(12), 095. arXiv:0711.2512v3. \url{https://doi.org/10.1088/1126-6708/2007/12/095}
+\bibitem{FPRW} R. Flauger, S. Paban, D. Robbins and T. Wrase (2009). Searching for slow-roll moduli inflation in massive type IIA supergravity with metric fluxes. \emph{Physical Review D, 79}, 086011. arXiv:0812.3886v3. \url{https://doi.org/10.1103/PhysRevD.79.086011}
+\bibitem{CGM} B. de Carlos, A. Guarino and J. M. Moreno (2010). Flux moduli stabilisation, supergravity algebras and no-go theorems. \emph{Journal of High Energy Physics, 2010}(01), 012. arXiv:0907.5580v3. \url{https://doi.org/10.1007/JHEP01(2010)012}
+\bibitem{PQS} D. Prieto, J. Quirant and P. Shukla (2024). On the limitations of non-geometric fluxes to realize dS vacua. \emph{Journal of High Energy Physics, 2024}(05), 008. arXiv:2402.13899v2. \url{https://doi.org/10.1007/JHEP05(2024)008}
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,64 @@
+{
+ "title": "A gradient bound for all Bianchi-compatible fluxes in a rigid type IIA orientifold truncation",
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "description": "<p><strong>Unrefereed research candidate.</strong> A complete flux-constraint reduction excludes positive stationary points in a specified eight-field potential.</p><p><strong>Context.</strong> To describe a de Sitter vacuum with constant scalar fields, an effective potential needs a stationary point above zero. In the rigid type IIA orientifold of T<sup>6</sup>/(Z<sub>3</sub>&times;Z<sub>3</sub>) studied by Shukla (2021), analytic tests excluded positive stationary points in seven flux classes but left the generic nongeometric class S8 undecided. Earlier work gave the lower bound 27/13 on the dimensionless gradient measure &epsilon;<sub>V</sub> for simpler fluxes (Hertzberg, Kachru, Taylor and Tegmark 2007) and transferred no-go arguments by changes of field coordinates (Flauger, Paban, Robbins and Wrase 2009; de Carlos, Guarino and Moreno 2010).</p><p><strong>Results.</strong> The Bianchi identities force the eight NS flux coefficients to form a tensor of rank at most one, including all cases with zero entries. Three changes of the complex field coordinates turn the NS polynomial into a constant while preserving the complete real potential and its kinetic metric, so &epsilon;<sub>V</sub> &ge; 27/13 wherever V &gt; 0 on every branch, including S8. An integer-coefficient example attains 27/13. For an additive correction to create a positive stationary point, its value or one of two flux-dependent normalised directional derivatives must exceed 3/(37+4&radic;37), about 4.89%, of the sum of the positive classical flux energies; the threshold is sharp for arbitrary smooth local corrections, even with integer coefficients and real (unquantised) field values.</p><p><strong>Scope and assurance.</strong> The result concerns the specified tree-level eight-field potential. It omits nine blow-up modes, open-string fields and effects beyond that model; integer coefficients do not establish global compactification constraints; the sharp construction does not demonstrate a realizable string correction or a stable vacuum. The source-term sign follows Shukla (4.31) as printed; the holomorphic K and W of (4.32) give the opposite sign. Assurance: written proofs; three exact SymPy checkers replayed under python -O with negative controls; internal AI-assisted review (Codex gpt-6-astra lead, five-role review and re-check) and a Claude cross-model audit recorded as AI-assisted adversarial review. Not peer reviewed; no independent external verification is claimed.</p><p>Author: Anonymous. Text CC0-1.0; code MIT.</p>",
+ "creators": [
+  {
+   "name": "Anonymous"
+  }
+ ],
+ "access_right": "open",
+ "license": "cc-zero",
+ "version": "0.1.0-candidate",
+ "publication_date": "2026-12-02",
+ "doi": "10.5281/zenodo.24763574",
+ "keywords": [
+  "type IIA orientifold",
+  "flux compactification",
+  "de Sitter",
+  "no-go theorem",
+  "nongeometric fluxes",
+  "Bianchi identities",
+  "scalar potential",
+  "rank-one tensors"
+ ],
+ "notes": "Code (*.py, *.sh and the CI workflow) is MIT; prose, manuscript, bibliography, results and records are CC0-1.0.",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/ipitchford/rigid-orientifold-gradient-bound/tree/v0.1.0-candidate",
+   "relation": "isSupplementTo",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://evidencepress.org/releases/rigid-orientifold-gradient-bound/",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.1103/PhysRevD.103.086010",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1088/1126-6708/2007/12/095",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1103/PhysRevD.79.086011",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/JHEP01(2010)012",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/JHEP05(2024)008",
+   "relation": "references",
+   "scheme": "doi"
+  }
+ ]
+}

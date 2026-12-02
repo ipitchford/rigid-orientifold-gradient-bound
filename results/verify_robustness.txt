@@ -1,0 +1,2 @@
+Exact unsigned gradient-gap bound and normalised saturation data verified.
+Infimum = 0.04891486439693869
