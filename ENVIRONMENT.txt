@@ -14,7 +14,8 @@ verify_robustness.txt, which is the shortest repr of an IEEE double and is platf
 declared and none is applied. No output prints interpreter, environment, path or timing fields, so none are excluded.
 The macOS release replay matched every output byte for byte.
 Negative controls (exact changes; each altered copy must exit 1 under -O with "Check failed"):
-  verify.py            length_sq = 2*3**2 + 3*Rational(1,2)  ->  ... + 1         (metric length of X)
-  verify_robustness.py gap == 259*c**2-74*c+3                ->  ... +4           (gap polynomial constant)
-  verify_extensions.py equality total energy 13*H_point/4    ->  14*H_point/4     (equality-example energy)
+  verify.py            squared length of X increased by 1 (metric normalisation)
+  verify_robustness.py constant term of the gap polynomial changed from 3 to 4
+  verify_extensions.py total energy of the equality example changed from 13H/4 to 14H/4
+The exact sed edits are in .github/workflows/replay.yml.
 PDF: pdfTeX 1.40.29 (TeX Live), two passes with -halt-on-error via build.sh; 7 A4 pages; author metadata Anonymous.
